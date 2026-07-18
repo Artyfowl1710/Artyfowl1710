@@ -7,8 +7,10 @@
 <a href="https://www.linkedin.com/in/mihir-khatri-bbb57a37a/"><img src="https://img.shields.io/badge/LinkedIn-0A0E14?style=flat-square&logo=linkedin&logoColor=FF8A3D" /></a>
 <a href="https://www.kaggle.com/mihirkhatri1710"><img src="https://img.shields.io/badge/Kaggle-0A0E14?style=flat-square&logo=kaggle&logoColor=FF8A3D" /></a>
 <a href="https://leetcode.com/u/fowl1710/"><img src="https://img.shields.io/badge/LeetCode-0A0E14?style=flat-square&logo=leetcode&logoColor=FF8A3D" /></a>
+<a href="https://orcid.org/0009-0004-9166-6891"><img src="https://img.shields.io/badge/ORCID-0A0E14?style=flat-square&logo=orcid&logoColor=FF8A3D" /></a>
 <a href="https://substack.com/@arty1710"><img src="https://img.shields.io/badge/Substack-0A0E14?style=flat-square&logo=substack&logoColor=FF8A3D" /></a>
 <a href="mailto:khatrimihir672@gmail.com"><img src="https://img.shields.io/badge/Email-0A0E14?style=flat-square&logo=gmail&logoColor=FF8A3D" /></a>
+<a href="https://artyfowl1710.github.io/resume.pdf"><img src="https://img.shields.io/badge/Resume-0A0E14?style=flat-square&logo=readdotcv&logoColor=FF8A3D" /></a>
 
 </div>
 
@@ -16,14 +18,37 @@
 
 ## About
 
-I'm a Computer Science student at **Sardar Patel Institute of Technology, Mumbai**, working across computer vision, LLM systems, and applied research. I care about the mechanics underneath the model — sparse sampling, attention geometry, agent orchestration, and where a system quietly breaks.
+I'm a Computer Science student at **Sardar Patel Institute of Technology, Mumbai**, working across LLM inference efficiency, computer vision, and agentic systems. I care about the mechanics underneath the model — sparse sampling, attention geometry, agent orchestration, and where a system quietly breaks.
 
-Currently building **[Zenso](#zenso)**, a video engagement analytics platform, and **Sentinel**, a multi-agent LLM red-teaming harness. Most of what I ship starts as a Kaggle notebook and ends as something with an API.
+Published independent researcher (**Ro-SVD**, Zenodo 2026). Currently building **Zenso**, a video engagement analytics platform, and **Sentinel**, a multi-agent LLM red-teaming harness.
 
 ```text
 research(x)  ≈  the same math that governs chips, choices, cities, and careers
               — applied wherever it's actually useful.
 ```
+
+<br/>
+
+## Publication
+
+<table>
+<tr><td>
+
+### Ro-SVD: Position-Aware SVD Compression of KV Caches in GQA Models
+*Zenodo, May 2026*
+
+Online activation-level KV cache compression using position-aware truncated SVD on pre-RoPE key tensors in Grouped-Query Attention architectures.
+
+- Evaluated across **1,602 samples** on all 16 LongBench subsets, Qwen2.5-7B-Instruct, 4-bit NF4 quantisation, dual NVIDIA T4 GPUs
+- **73.91% win rate on ROUGE-L** against the uncompressed baseline while cutting KV-cache memory by **35.1%**
+- Adaptive staircase rank allocation with per-head energy thresholding for high-entropy attention heads
+- Custom CUDA de-rotation kernel with cuBLAS SGEMM batched low-rank projection; randomised SVD path reducing complexity from O(Thd²) to O(Thr log r)
+
+`CUDA` `cuBLAS` `Attention Mechanisms` `Inference Efficiency`
+[→ code & implementation](https://github.com/Artyfowl1710/Ro-SVD-Position-Aware-SVD-Compression-of-KV-Caches-in-Grouped-Query-Attention-Model)
+
+</td></tr>
+</table>
 
 <br/>
 
@@ -35,38 +60,20 @@ research(x)  ≈  the same math that governs chips, choices, cities, and careers
 <tr>
 <td width="50%" valign="top">
 
-### TRIBE v2 — Sparse Frame Engagement Prediction
-Temporal frame ablation on Meta FAIR's TRIBE architecture to find the minimum sampling density that preserves predictive signal for viewer engagement.
+### Zenso — Neural Engagement Analytics
+Video engagement analytics platform. E(t) engagement scoring with hemodynamic lag correction, six-module LangGraph agent architecture, sparse-frame sampling (16 frames holds >0.99 Pearson r vs. full density at 7.5x speedup).
 
-**Result:** 16-frame sampling holds **>0.99 Pearson r** against full-density baselines at a **7.5x** inference speedup.
-
-`PyTorch` `Kaggle` `Video Understanding`
-
-</td>
-<td width="50%" valign="top">
-
-### Ro-SVD — Position-Aware KV Cache Compression
-Compression scheme for grouped-query attention KV caches that preserves positional structure under low-rank projection, aimed at long-context inference cost.
-
-`Attention Mechanisms` `Inference Efficiency`
+`LangGraph` `PyTorch` `FastAPI`
+<br/>*In active development — private (Kaggle/local) pending IP protection*
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### Sentinel — Cross-Modal LLM Red-Teaming
 Multi-agent harness (LangGraph + OpenRouter/NVIDIA NIM) probing LLMs across five attack categories, with a cross-modal extension measuring how jailbreak success shifts across text, image, and video delivery — the "modality gap."
 
 `LangGraph` `AI Safety` `Multi-Agent`
-
-</td>
-<td width="50%" valign="top">
-
-### Future Work
-Extending Sentinel's modality-gap measurements into a reproducible benchmark; exploring adaptive-rank variants of Ro-SVD under real serving loads.
-
-`Open`
+<br/>*In active development — private (Kaggle/local) pending IP protection*
 
 </td>
 </tr>
@@ -80,20 +87,12 @@ Extending Sentinel's modality-gap measurements into a reproducible benchmark; ex
 <tr>
 <td width="33%" valign="top">
 
-**Zenso**
-Neural engagement analytics platform. E(t) engagement scoring with hemodynamic lag correction, six-module LangGraph agent architecture, built on TRIBE v2.
+**[SkillFlow AI](https://skill-flow-ai.netlify.app/)**
+Agentic peer skill-bartering platform built for the JPMC Agastya Foundation. Autonomous matching between learners and mentors, no manual moderation.
 
-`Python` `PyTorch` `LangGraph` `FastAPI`
-<br/>Status: **Active — building**
-
-</td>
-<td width="33%" valign="top">
-
-**Sentinel**
-Multi-agent red-teaming harness for LLM safety evaluation across five attack categories, with cross-modal jailbreak measurement.
-
-`LangGraph` `OpenRouter` `NVIDIA NIM`
-<br/>Status: **Active — hackathon build**
+`FastAPI` `Full-Stack` `Agentic`
+<br/>[Live app ↗](https://skill-flow-ai.netlify.app/) · [Code ↗](https://github.com/Artyfowl1710/skill-flow)
+<br/>Status: **Deployed**
 
 </td>
 <td width="33%" valign="top">
@@ -105,37 +104,67 @@ Automated form discovery and filling agent using LangGraph, Playwright, and Clau
 <br/>Status: **Complete**
 
 </td>
+<td width="33%" valign="top">
+
+**Automated Form-Filling Agent**
+LLM agent that parses a target form's structure and generates Selenium automation to autofill it from a stored user profile. Built for FAR AWAY 2026.
+
+`LangGraph` `Selenium`
+<br/>[Code ↗](https://github.com/kaival775/faraway-hack)
+<br/>Status: **Complete**
+
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 
-**AI Chess**
-Combines Stockfish's search with a multimodal LLM layer for natural-language explanation of engine decisions.
+**Mineguard — YOLO Rockfall Detection**
+Safety-critical rockfall detection on limited annotated datasets; precision-recall analysis across IoU thresholds.
 
-`Stockfish` `Multimodal LLM`
-<br/>Status: **Active**
-
-</td>
-<td width="33%" valign="top">
-
-**The Scar Map**
-Disaster damage assessment for Indian farmers using satellite imagery, ResNet-18, and Grad-CAM explainability.
-
-`PyTorch` `ResNet-18` `Grad-CAM`
+`YOLO` `Computer Vision`
+<br/>[Code ↗](https://github.com/Artyfowl1710/mineguard)
 <br/>Status: **Complete**
 
 </td>
 <td width="33%" valign="top">
 
-**SkillFlow AI**
-Peer skill-bartering platform, deployed with the JPMC Agastya Foundation.
+**Willovate Talent Hunt**
+Production-grade ML service shipped under hackathon time constraints.
 
-`FastAPI` `Full-Stack`
-<br/>Status: **Deployed**
+`FastAPI` `Docker`
+<br/>[Code ↗](https://github.com/Artyfowl1710/willovate-talent-hunt)
+<br/>Status: **Complete**
+
+</td>
+<td width="33%" valign="top">
+
+**Transformer From Scratch**
+Multi-head self-attention, causal masking, positional encoding, and autoregressive decoding implemented from first principles.
+
+`PyTorch`
+<br/>Status: **Complete**
 
 </td>
 </tr>
 </table>
+
+<br/>
+
+## Industry Experience
+
+**AI/ML Intern — Daten & Wissen Pvt. Ltd.** · 2025
+Fine-tuned PaddleOCR models for license plate detection and recognition (~88% end-to-end accuracy); evaluated U-Net/SAM/ResNet segmentation backbones for production latency–accuracy trade-offs; ran Optuna hyperparameter sweeps.
+
+<br/>
+
+## Certifications
+
+- Hugging Face — Agents Course, Unit 1 Fundamentals Certificate
+- Hugging Face — NLP Course Certificate
+- Google Cloud Skills Boost — Agent Fundamentals
+- Google Cloud Skills Boost — Use Machine Learning APIs on Google Cloud (skill badge)
+- NVIDIA Deep Learning Institute — Agentic AI Explained
+- Docker Essentials: Container Networking
 
 <br/>
 
@@ -145,7 +174,7 @@ Peer skill-bartering platform, deployed with the JPMC Agastya Foundation.
 
 **Languages**
 <br/>
-<img src="https://skillicons.dev/icons?i=python,cpp,java,c" />
+<img src="https://skillicons.dev/icons?i=python,cpp,java,c,js" />
 
 **AI / ML**
 <br/>
