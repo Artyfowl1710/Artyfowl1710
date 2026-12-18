@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://artyfowl1710.github.io/">
-    <img src="./assets/hero-banner.svg" alt="Mihir Khatri - LLM Inference Systems, Safe Reinforcement Learning, Local-First Agentic Software" width="100%" />
+    <img src="./assets/hero_banner.svg" alt="Mihir Khatri - LLM Inference Systems, Safe Reinforcement Learning, Local-First Agentic Software" width="100%" />
   </a>
 </div>
 
@@ -16,7 +16,7 @@
 <br />
 
 <div align="center">
-  <img src="./assets/research-telemetry.svg" alt="Research and Systems Telemetry: Ro-SVD, Indra, and Pathwise Safe RL" width="100%" />
+  <img src="./assets/research_telemetry.svg" alt="Research and Systems Telemetry: Ro-SVD, Indra, and Pathwise Safe RL" width="100%" />
 </div>
 
 <br />
