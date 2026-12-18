@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Mihir Khatri - LLM Inference Systems, Safe Reinforcement Learning, Local-First Agentic Software">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0B0A"/>
+      <stop offset="55%" stop-color="#111311"/>
+      <stop offset="100%" stop-color="#141F1B"/>
+    </linearGradient>
+    <linearGradient id="ribbonForest" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#26604E" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#26604E" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#ADD2B7" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#D0D656" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ribbonCobalt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2472E0" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#2472E0" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#ADD2B7" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#EFEDE5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ribbonVermilion" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D5200F" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#D5200F" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#D0D656" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#D5200F" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="340" rx="18"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+
+      .flow-1 {
+        stroke-dasharray: 420 180;
+        animation: dashFlow 9s linear infinite;
+      }
+      .flow-2 {
+        stroke-dasharray: 320 220;
+        animation: dashFlowRev 12s linear infinite;
+      }
+      .flow-3 {
+        stroke-dasharray: 260 200;
+        animation: dashFlow 15s linear infinite;
+      }
+      .pulse-dot {
+        animation: pulseGlow 2.4s ease-in-out infinite;
+        transform-origin: 58px 46px;
+      }
+      .scanline {
+        animation: scanMove 7s ease-in-out infinite;
+      }
+      .bar-a { animation: barBreathA 4.2s ease-in-out infinite; transform-origin: 0 100%; }
+      .bar-b { animation: barBreathB 4.2s ease-in-out infinite 0.5s; transform-origin: 0 100%; }
+      .bar-c { animation: barBreathC 4.2s ease-in-out infinite 1.0s; transform-origin: 0 100%; }
+
+      @keyframes dashFlow {
+        0% { stroke-dashoffset: 600; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes dashFlowRev {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 540; }
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.35); }
+      }
+      @keyframes scanMove {
+        0%, 100% { transform: translateY(0px); opacity: 0.14; }
+        50% { transform: translateY(290px); opacity: 0.28; }
+      }
+      @keyframes barBreathA {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.65; }
+      }
+      @keyframes barBreathB {
+        0%, 100% { opacity: 0.9; }
+        50% { opacity: 0.55; }
+      }
+      @keyframes barBreathC {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.6; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Canvas Background -->
+    <rect x="0" y="0" width="1200" height="340" fill="url(#bgGrad)"/>
+
+    <!-- Subtle Architectural Grid -->
+    <g stroke="#EFEDE5" stroke-opacity="0.045" stroke-width="1">
+      <line x1="0" y1="76" x2="1200" y2="76"/>
+      <line x1="0" y1="254" x2="1200" y2="254"/>
+      <line x1="740" y1="0" x2="740" y2="340"/>
+      <line x1="970" y1="0" x2="970" y2="340"/>
+    </g>
+
+    <!-- Subtle Animated Scanline -->
+    <rect class="scanline" x="740" y="18" width="460" height="2" fill="#ADD2B7"/>
+
+    <!-- Creovo Flow-State Animated Ribbons -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M 620 295 C 740 240, 810 85, 955 125 C 1070 158, 1110 55, 1235 88"
+            stroke="#26604E" stroke-opacity="0.22" stroke-width="26"/>
+      <path class="flow-1" d="M 620 295 C 740 240, 810 85, 955 125 C 1070 158, 1110 55, 1235 88"
+            stroke="url(#ribbonForest)" stroke-width="5"/>
+
+      <path d="M 650 320 C 790 280, 865 150, 995 178 C 1105 202, 1135 125, 1235 148"
+            stroke="#2472E0" stroke-opacity="0.16" stroke-width="18"/>
+      <path class="flow-2" d="M 650 320 C 790 280, 865 150, 995 178 C 1105 202, 1135 125, 1235 148"
+            stroke="url(#ribbonCobalt)" stroke-width="3.2"/>
+
+      <path class="flow-3" d="M 700 260 C 815 175, 910 250, 1030 132 C 1105 58, 1165 92, 1230 62"
+            stroke="url(#ribbonVermilion)" stroke-width="2.4"/>
+    </g>
+
+    <!-- Floating Orbiting Nodes on the Ribbon -->
+    <circle cx="955" cy="125" r="4.5" fill="#D0D656">
+      <animate attributeName="r" values="4;6.5;4" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.5;1" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="995" cy="178" r="3.5" fill="#2472E0">
+      <animate attributeName="r" values="3;5.5;3" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1030" cy="132" r="3.5" fill="#D5200F">
+      <animate attributeName="r" values="3;5;3" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Top Status Row -->
+    <circle class="pulse-dot" cx="58" cy="46" r="5" fill="#D5200F"/>
+    <text x="74" y="51" fill="#EFEDE5" fill-opacity="0.82" font-size="12" letter-spacing="2.2" class="mono">
+      RAIT ACCEPTED  ·  INDRA v1.8.0-rc.1  ·  SPIT MUMBAI
+    </text>
+    <text x="1152" y="51" text-anchor="end" fill="#ADD2B7" fill-opacity="0.75" font-size="11.5" letter-spacing="1.6" class="mono">
+      @ARTYFOWL1710  /  MONOGRAPH 2026
+    </text>
+
+    <!-- Hero Typography -->
+    <text x="52" y="148" fill="#EFEDE5" font-size="62" font-weight="800" letter-spacing="-1.8" class="sans">
+      MIHIR KHATRI
+    </text>
+    <text x="54" y="190" fill="#D3DEA6" font-size="24" class="serif">
+      LLM inference systems, safe reinforcement learning, and local-first agents.
+    </text>
+    <text x="54" y="226" fill="#EFEDE5" fill-opacity="0.62" font-size="13.5" class="mono">
+      B.Tech CSE (9.4 CGPA)  ·  IIITDM Kancheepuram &amp; IIT Jodhpur Research  ·  Origo Labs
+    </text>
+
+    <!-- Bottom Three Grounded Metric Plates -->
+    <g transform="translate(52, 274)">
+      <rect class="bar-a" x="0" y="0" width="3" height="40" fill="#D5200F" rx="1.5"/>
+      <text x="14" y="15" fill="#EFEDE5" font-size="16" font-weight="700" class="sans">Ro-SVD · 1.53x–1.92x</text>
+      <text x="14" y="34" fill="#EFEDE5" fill-opacity="0.58" font-size="11.5" class="mono">RAIT Accepted · +0.0097 ROUGE-L</text>
+    </g>
+
+    <g transform="translate(345, 274)">
+      <rect class="bar-b" x="0" y="0" width="3" height="40" fill="#D0D656" rx="1.5"/>
+      <text x="14" y="15" fill="#EFEDE5" font-size="16" font-weight="700" class="sans">Indra · 50.0% TB2</text>
+      <text x="14" y="34" fill="#EFEDE5" fill-opacity="0.58" font-size="11.5" class="mono">5/10 vs 4/10 Base · MIT Windows x64</text>
+    </g>
+
+    <g transform="translate(658, 274)">
+      <rect class="bar-c" x="0" y="0" width="3" height="40" fill="#2472E0" rx="1.5"/>
+      <text x="14" y="15" fill="#EFEDE5" font-size="16" font-weight="700" class="sans">Safe RL · 0 AC Violations</text>
+      <text x="14" y="34" fill="#EFEDE5" fill-opacity="0.58" font-size="11.5" class="mono">IEEE TPS (Q1) Under Review · -5.5% JPL</text>
+    </g>
+
+    <!-- Crisp Outer Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="17.25" fill="none" stroke="#EFEDE5" stroke-opacity="0.14" stroke-width="1.5"/>
+  </g>
+</svg>

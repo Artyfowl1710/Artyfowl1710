@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Research and Systems Telemetry: Ro-SVD, Indra, and Pathwise Safe RL">
+  <defs>
+    <clipPath id="stripClip">
+      <rect x="0" y="0" width="1200" height="220" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+
+      .packet {
+        stroke-dasharray: 18 110;
+        animation: packetRun 2.8s linear infinite;
+      }
+      .safe-wave {
+        stroke-dasharray: 280;
+        stroke-dashoffset: 280;
+        animation: drawWave 4.5s ease-in-out infinite;
+      }
+      .bar-grow-1 { animation: barPulse 3.6s ease-in-out infinite; }
+      .bar-grow-2 { animation: barPulse 3.6s ease-in-out infinite 0.35s; }
+      .bar-grow-3 { animation: barPulse 3.6s ease-in-out infinite 0.7s; }
+
+      @keyframes packetRun {
+        0% { stroke-dashoffset: 128; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes drawWave {
+        0% { stroke-dashoffset: 280; opacity: 0.3; }
+        45% { stroke-dashoffset: 0; opacity: 1; }
+        85% { stroke-dashoffset: 0; opacity: 1; }
+        100% { stroke-dashoffset: -280; opacity: 0.3; }
+      }
+      @keyframes barPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.62; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#stripClip)">
+    <rect x="0" y="0" width="1200" height="220" fill="#0E0F0E"/>
+
+    <!-- Column Dividers -->
+    <line x1="400" y1="22" x2="400" y2="198" stroke="#EFEDE5" stroke-opacity="0.1" stroke-width="1"/>
+    <line x1="800" y1="22" x2="800" y2="198" stroke="#EFEDE5" stroke-opacity="0.1" stroke-width="1"/>
+
+    <!-- PANEL 1: Ro-SVD Three-Zone Rank Schedule -->
+    <g transform="translate(28, 26)">
+      <text x="0" y="14" fill="#D5200F" font-size="11" letter-spacing="1.8" class="mono">01 / RO-SVD · RAIT ACCEPTED</text>
+      <text x="0" y="40" fill="#EFEDE5" font-size="18" font-weight="700" class="sans">Pre-RoPE Thin SVD Cache</text>
+      <text x="0" y="59" fill="#EFEDE5" fill-opacity="0.58" font-size="11.5" class="mono">Qwen2.5-7B NF4 · 1,539 LongBench Evals</text>
+
+      <!-- 3-zone rank bars -->
+      <g transform="translate(0, 82)">
+        <text x="0" y="12" fill="#EFEDE5" fill-opacity="0.7" font-size="10.5" class="mono">EARLY (r=96)</text>
+        <rect x="98" y="2" width="230" height="12" rx="3" fill="#1C201E"/>
+        <rect class="bar-grow-1" x="98" y="2" width="172" height="12" rx="3" fill="#26604E"/>
+        <text x="336" y="12" text-anchor="end" fill="#ADD2B7" font-size="10.5" class="mono">75%</text>
+
+        <text x="0" y="34" fill="#EFEDE5" fill-opacity="0.7" font-size="10.5" class="mono">MID   (r=80)</text>
+        <rect x="98" y="24" width="230" height="12" rx="3" fill="#1C201E"/>
+        <rect class="bar-grow-2" x="98" y="24" width="144" height="12" rx="3" fill="#ADD2B7"/>
+        <text x="336" y="34" text-anchor="end" fill="#ADD2B7" font-size="10.5" class="mono">63%</text>
+
+        <text x="0" y="56" fill="#EFEDE5" fill-opacity="0.7" font-size="10.5" class="mono">LATE  (r=64)</text>
+        <rect x="98" y="46" width="230" height="12" rx="3" fill="#1C201E"/>
+        <rect class="bar-grow-3" x="98" y="46" width="115" height="12" rx="3" fill="#D0D656"/>
+        <text x="336" y="56" text-anchor="end" fill="#D0D656" font-size="10.5" class="mono">50%</text>
+      </g>
+
+      <text x="0" y="166" fill="#EFEDE5" fill-opacity="0.82" font-size="11.5" class="mono">
+        C10 1.53x · gov_report +0.0199 (10/10, p=0.031)
+      </text>
+    </g>
+
+    <!-- PANEL 2: Indra Agentic Pipeline -->
+    <g transform="translate(428, 26)">
+      <text x="0" y="14" fill="#D0D656" font-size="11" letter-spacing="1.8" class="mono">02 / INDRA · ORIGO LABS</text>
+      <text x="0" y="40" fill="#EFEDE5" font-size="18" font-weight="700" class="sans">Local-First AI Workstation</text>
+      <text x="0" y="59" fill="#EFEDE5" fill-opacity="0.58" font-size="11.5" class="mono">Windows x64 · v1.8.0-rc.1 · MIT License</text>
+
+      <!-- Animated 4-Stage Pipeline -->
+      <g transform="translate(0, 92)">
+        <line x1="36" y1="22" x2="306" y2="22" stroke="#EFEDE5" stroke-opacity="0.16" stroke-width="2"/>
+        <line class="packet" x1="36" y1="22" x2="306" y2="22" stroke="#D0D656" stroke-width="3" stroke-linecap="round"/>
+
+        <rect x="0" y="6" width="72" height="32" rx="7" fill="#181C19" stroke="#26604E" stroke-width="1.3"/>
+        <text x="36" y="26" text-anchor="middle" fill="#EFEDE5" font-size="10.5" class="mono">INDEX</text>
+
+        <rect x="90" y="6" width="72" height="32" rx="7" fill="#181C19" stroke="#ADD2B7" stroke-width="1.3"/>
+        <text x="126" y="26" text-anchor="middle" fill="#EFEDE5" font-size="10.5" class="mono">PLAN</text>
+
+        <rect x="180" y="6" width="72" height="32" rx="7" fill="#181C19" stroke="#D0D656" stroke-width="1.3"/>
+        <text x="216" y="26" text-anchor="middle" fill="#D0D656" font-size="10.5" class="mono">GATE</text>
+
+        <rect x="270" y="6" width="74" height="32" rx="7" fill="#181C19" stroke="#2472E0" stroke-width="1.3"/>
+        <text x="307" y="26" text-anchor="middle" fill="#EFEDE5" font-size="10.5" class="mono">SANDBOX</text>
+      </g>
+
+      <text x="0" y="166" fill="#EFEDE5" fill-opacity="0.82" font-size="11.5" class="mono">
+        Terminal-Bench 2.0: 50.0% (5/10) vs 40.0% Base
+      </text>
+    </g>
+
+    <!-- PANEL 3: IEEE TPS Safe RL Projection -->
+    <g transform="translate(828, 26)">
+      <text x="0" y="14" fill="#2472E0" font-size="11" letter-spacing="1.8" class="mono">03 / IEEE TPS (Q1) · UNDER REVIEW</text>
+      <text x="0" y="40" fill="#EFEDE5" font-size="18" font-weight="700" class="sans">Pathwise Safe RL Control</text>
+      <text x="0" y="59" fill="#EFEDE5" fill-opacity="0.58" font-size="11.5" class="mono">IEEE 33-Bus Feeder · Caltech &amp; JPL ACN-Data</text>
+
+      <!-- Safe Polyhedral Bound Corridor -->
+      <g transform="translate(0, 78)">
+        <rect x="0" y="14" width="340" height="44" rx="4" fill="#26604E" fill-opacity="0.16"/>
+        <line x1="0" y1="14" x2="340" y2="14" stroke="#ADD2B7" stroke-opacity="0.55" stroke-dasharray="4 4" stroke-width="1"/>
+        <line x1="0" y1="58" x2="340" y2="58" stroke="#ADD2B7" stroke-opacity="0.55" stroke-dasharray="4 4" stroke-width="1"/>
+        <text x="336" y="10" text-anchor="end" fill="#ADD2B7" fill-opacity="0.7" font-size="9.5" class="mono">AC VOLTAGE BOUND</text>
+
+        <!-- Safe trajectory curve -->
+        <path class="safe-wave" d="M 6 44 C 45 20, 82 52, 128 32 C 175 16, 218 48, 265 28 C 296 18, 318 36, 336 30"
+              fill="none" stroke="#2472E0" stroke-width="2.6" stroke-linecap="round"/>
+      </g>
+
+      <text x="0" y="166" fill="#EFEDE5" fill-opacity="0.82" font-size="11.5" class="mono">
+        JPL -4.6 to -5.5% Cost · 0 AC Violations
+      </text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="15.25" fill="none" stroke="#EFEDE5" stroke-opacity="0.12" stroke-width="1.5"/>
+  </g>
+</svg>
